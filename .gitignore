@@ -1,0 +1,17 @@
+# 本机专用的补充说明不进仓库
+local/
+
+# 素材记录只留在本机（里面是本机路径），只提交说明和模板
+asset-records/*
+!asset-records/README.md
+!asset-records/_模板.md
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
